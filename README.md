@@ -195,7 +195,7 @@ No model performance or business savings are claimed until measured.
 - [x] Initialise repository and Python package
 - [x] Configure dependency management and development tools
 - [x] Add smoke test and CI workflow
-- [ ] Verify project foundation and CI execution (`v0.1.0`)
+- [x] Verify project foundation and CI execution (`v0.1.0`)
 - [ ] Acquire, inspect and validate public datasets
 - [ ] Perform exploratory data analysis and preprocessing
 - [ ] Train and evaluate baseline ML models
