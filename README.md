@@ -12,10 +12,6 @@ technicians resolve issues with evidence-grounded recommendations. It combines s
 machine learning, hybrid retrieval and generative AI in a reproducible, modular system, with a
 human in control of every consequential decision.
 
-> **Project status:** Initial development. The Python package, development environment, smoke
-> test and CI workflow are in place. The AI/ML components below are planned and not yet
-> implemented or evaluated.
-
 ## Problem statement
 
 Enterprise IT service desks handle large volumes of support requests. Manual classification,
@@ -190,7 +186,7 @@ Raw datasets, credentials and large model artifacts are never committed.
 Traditional ML baselines will be compared with fine-tuned Transformer models on held-out data.
 No model performance or business savings are claimed until measured.
 
-## Development roadmap
+<!-- ## Development roadmap
 
 - [x] Initialise repository and Python package
 - [x] Configure dependency management and development tools
@@ -204,7 +200,7 @@ No model performance or business savings are claimed until measured.
 - [ ] Build grounded resolution assistant with human review
 - [ ] Integrate backend and demonstration interface
 - [ ] Add experiment tracking, monitoring and integration tests
-- [ ] Deploy and publish measured results and demo
+- [ ] Deploy and publish measured results and demo -->
 
 ## Documentation
 
