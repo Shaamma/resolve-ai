@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ResolveAI
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+models/
+mlruns/
+mlartifacts/
+.env
