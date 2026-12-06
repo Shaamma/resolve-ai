@@ -230,3 +230,11 @@ models/
 mlruns/
 mlartifacts/
 .env
+.env.*
+!.env.example
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+qdrant_storage/

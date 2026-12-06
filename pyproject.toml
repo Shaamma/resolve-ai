@@ -1,7 +1,7 @@
 [project]
 name = "resolve-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "An end-to-end enterprise AI service desk platform integrating intelligent ticket classification, semantic retrieval, agentic resolution, and production ML pipelines."
 readme = "README.md"
 authors = [
     { name = "Shaamma", email = "shaamasajahan@gmail.com" }
