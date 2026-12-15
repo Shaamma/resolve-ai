@@ -15,6 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
+resolve-ai-inspect = "resolve_ai.data.inspection:main"
 resolve-ai-download = "resolve_ai.data.acquisition:main"
 resolve-ai = "resolve_ai:main"
 

@@ -1,0 +1,37 @@
+# Dataset inspection settings (resolve-ai-inspect).
+# The dataset and revision come from configs/data.toml.
+
+[report]
+output_dir = "reports/data_quality"
+split = "train"
+# Language analysed separately alongside the full dataset.
+focus_language = "en"
+# Rows shown in Markdown tables; the JSON report always holds every value.
+top_n = 15
+
+[leakage]
+# A tag is flagged when at least this many tickets carry it and at least this share of
+# those tickets has the same label.
+min_tag_support = 50
+purity_threshold = 0.9
+# Cramér's V at or above this marks a metadata column as strongly tied to a label.
+association_threshold = 0.3
+
+[domain]
+# Queues treated as core IT support. Queues starting with a listed prefix also count.
+it_core_queues = ["IT Support", "Technical Support", "Service Outages and Maintenance"]
+it_core_queue_prefixes = ["IT & Technology/"]
+# Queues that may hold IT issues but are not IT by definition.
+it_adjacent_queues = ["Product Support"]
+# Case-insensitive prefixes matched at the start of a word in subject + body (English and
+# German). A heuristic signal only, compared across queues to see how well it separates them.
+it_keywords = [
+    "vpn", "password", "passwort", "kennwort", "login", "log-in", "anmeld", "sso",
+    "mfa", "2fa", "authentif", "authentic", "network", "netzwerk", "wifi", "wi-fi", "wlan",
+    "router", "firewall", "server", "laptop", "desktop", "computer", "rechner", "printer",
+    "drucker", "e-mail", "email", "outlook", "software", "hardware", "firmware", "install",
+    "betriebssystem", "operating system", "windows", "macos", "linux", "database",
+    "datenbank", "malware", "virus", "ransomware", "phishing", "cloud", "backup",
+    "datensicherung", "permission", "berechtigung", "crash", "absturz", "abgestürzt",
+    "bug", "outage", "ausfall", "downtime", "api", "saas", "crm", "erp",
+]
