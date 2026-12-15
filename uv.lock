@@ -814,6 +814,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "datasets" },
+    { name = "huggingface-hub" },
     { name = "numpy" },
     { name = "pandas" },
 ]
@@ -833,6 +834,7 @@ notebooks = [
 [package.metadata]
 requires-dist = [
     { name = "datasets", specifier = ">=5.2.0" },
+    { name = "huggingface-hub", specifier = ">=2.7.0" },
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "pandas", specifier = ">=3.1.2" },
 ]

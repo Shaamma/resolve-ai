@@ -1,0 +1,14 @@
+# Dataset acquisition settings.
+# CLI flags override these values.
+
+[dataset]
+id = "Tobi-Bueck/customer-support-tickets"
+
+# Pinned commit, resolved from "main" on 2026-12-15 (Hub last modified 2026-06-28).
+# To update: set revision = "main", run resolve-ai-download, then pin the new SHA.
+revision = "ddf1c81a5475992c4fa6752bf1e8b4e31f07bbeb"
+
+expected_splits = ["train"]
+
+[paths]
+raw_dir = "data/raw"
